@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To my GF💖</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdf2f8; /* Fundo rosinha claro */
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.5;
+            margin-bottom: 30px;
+            color: #4b5563;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        button {
+            background-color: #f472b6; /* Rosa pastel pros botões */
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            font-size: 1em;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #db2777;
+            transform: scale(1.02);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div id="page1" class="page active">
+            <p>oiiiii lunaaaaaaaaa feliz dias dos namorados para nós dois (nosso dia ne vida❤️❤️❤️❤️) eu fiz esse site aqui pra te dar de presente junto com a carta entao tu vai responder algumas coisas simplesmente porque sim e porque eu quero🤤🤤🤤🤤🤤🤤🤤
+</p>
+            <button onclick="goToPage('page2')">passar a pagina</button>
+        </div>
+
+        <div id="page2" class="page">
+            <p>gata qual é o meu autor/autora favorita(tu ja sabe dessa ne)</p>
+            <div class="options">
+                <button onclick="checkAnswer(false, 'page3', 'error2')">H.P lovecraft</button>
+                <button onclick="checkAnswer(false, 'page3', 'error2')">Cassandra Clare</button>
+                <button onclick="checkAnswer(true, 'page3', 'error2')">Holly Black</button>
+                <button onclick="checkAnswer(false, 'page3', 'error2')">Bram Stoker</button>
+            </div>
+        </div>
+
+        <div id="error2" class="page">
+            <p>eu sei que tu errou de proposito pra ver como que o site funciona viu volte la e marque a certa🖕🖕🖕</p>
+            <button onclick="goToPage('page2')">voltar para a pagina anterior</button>
+        </div>
+
+        <div id="page3" class="page">
+            <p>mô que dia a gente se beijou pela primeira vez</p>
+            <div class="options">
+                <button onclick="checkAnswer(false, 'page4', 'error3')">31 de outubro</button>
+                <button onclick="checkAnswer(true, 'page4', 'error3')">1 de novembro</button>
+                <button onclick="checkAnswer(false, 'page4', 'error3')">1 de outubro</button>
+                <button onclick="checkAnswer(false, 'page4', 'error3')">31 de novembro</button>
+            </div>
+        </div>
+
+        <div id="error3" class="page">
+            <p>eu tenho essa data literal marcada nas minhas notas pra nao esquecer SKSKSKSKSKSKSKKS espere alguma coisa muito especial vinda de mim nessa data daqui a um ano ou alguns anos</p>
+            <button onclick="goToPage('page3')">voltar para a pagina anterior</button>
+        </div>
+
+        <div id="page4" class="page">
+            <p>gata qual é a minha comida favorita(essa é ez peasy lemon squeezy)</p>
+            <div class="options">
+                <button onclick="checkAnswer(true, 'page5', 'error4')">sushi</button>
+                <button onclick="checkAnswer(false, 'page5', 'error4')">lasanha</button>
+                <button onclick="checkAnswer(false, 'page5', 'error4')">pizza</button>
+                <button onclick="checkAnswer(false, 'page5', 'error4')">strogonoff</button>
+            </div>
+        </div>
+
+        <div id="error4" class="page">
+            <p>eu literalmente comi isso ontem mano SKSKSKSKSSKSKSKS</p>
+            <button onclick="goToPage('page4')">voltar para a pagina anterior</button>
+        </div>
+
+        <div id="page5" class="page">
+            <p>luna qual o meu hobby favorito(eu amo muito fazer isso sem zueira)</p>
+            <div class="options">
+                <button onclick="checkAnswer(true, 'page6', 'error5')">instalar linux diferentes toda vez igual um autista</button>
+                <button onclick="checkAnswer(false, 'page6', 'error5')">jogar osu toda hora em qualquer lugar</button>
+                <button onclick="checkAnswer(false, 'page6', 'error5')">ouvir qualquer tipo de música dependendo da vibe</button>
+                <button onclick="checkAnswer(false, 'page6', 'error5')">ver todos os animes de romance que lanca em todas as temporadas</button>
+            </div>
+        </div>
+
+        <div id="error5" class="page">
+            <p>essa foi a mais dificil então é a mais dboa de tu errar mas eu amo muito mesmo mas que tudo instalar linux diferentes simplesmente porque eu gosto de ver como eles funcionam SKSSKSKSKSKSKSSKS</p>
+            <button onclick="goToPage('page5')">voltar para a pagina anterior</button>
+        </div>
+
+        <div id="page6" class="page">
+            <p>por fim a ultima pergunta quantas vezes a gente deve se beijar na próxima vez que a gente se ver😘😘😘</p>
+            <div class="options">
+                <button onclick="checkAnswer(false, 'page7', 'error6')">uma vez só😞</button>
+                <button onclick="checkAnswer(false, 'page7', 'error6')">duas vezes🥱🥱</button>
+                <button onclick="checkAnswer(false, 'page7', 'error6')">três vezes💋💋💋</button>
+                <button onclick="checkAnswer(true, 'page7', 'error6')">várias vezes😘😘🤤🤤</button>
+            </div>
+        </div>
+
+        <div id="error6" class="page">
+            <p>claro que é varias vezes ne gata duhhhhhhh SKSKSKSKSKSKSKSK</p>
+            <button onclick="goToPage('page6')">voltar para a pagina anterior</button>
+        </div>
+
+        <div id="page7" class="page">
+            <p>oeoeieoeoi muito obrigado por responder as perguntas. Eu nao recebo as respostas das tuas perguntas porque eu achei melhor desse jeito então nada do que tu respondeu vem pra mim, mas agora eu só quero te agradecer por ser a pessoa que tu é pra mim e como tu também me trata muito bem e eu quero que tu saiba que eu amo o teu jeitinho por mais tu ache que possa parecer chata as vezes.</p>
+            <p>Eu ia até fazer outra pergunta que é sobre quem eu amo mais só que a resposta é bem clara(é tu sua linda), eu sei que com a distância pode acabar sendo mais difícil só que independente eu ainda te amo muito e MUITO mais do que tu sequer pode imaginar então eu só espero que tu tenha um bom dia dos namorados(no caso que nós tenhamos né SKSKSKSKSKS) byeeeee gata</p>
+            <button onclick="goToPage('page1')">voltar para a página um</button>
+        </div>
+
+    </div>
+
+    <script>
+        function goToPage(pageId) {
+            // Esconde todas as páginas
+            document.querySelectorAll('.page').forEach(function(page) {
+                page.classList.remove('active');
+            });
+            // Mostra a página solicitada
+            document.getElementById(pageId).classList.add('active');
+        }
+
+        function checkAnswer(isCorrect, nextPageId, errorPageId) {
+            if (isCorrect) {
+                goToPage(nextPageId);
+            } else {
+                goToPage(errorPageId);
+            }
+        }
+    </script>
+</body>
+</html>
